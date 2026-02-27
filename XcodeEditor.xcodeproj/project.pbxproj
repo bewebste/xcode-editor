@@ -683,7 +683,9 @@
 			developmentRegion = English;
 			hasScannedForEncodings = 0;
 			knownRegions = (
+				English,
 				en,
+				Base,
 			);
 			mainGroup = 6BE8FDA31C01C190001EF5B3;
 			productRefGroup = 6BE8FDAE1C01C190001EF5B3 /* Products */;
